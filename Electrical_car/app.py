@@ -6,6 +6,8 @@ from langchain_openai import ChatOpenAI
 from langchain_core.prompts import PromptTemplate
 import os
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 # Load your OpenAI API key (set your actual key here or through environment variables)
